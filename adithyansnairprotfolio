@@ -1,0 +1,549 @@
+[1:47 am, 20/06/2026] adithyan s nair: in store music audio advertisment
+[7:29 pm, 20/06/2026] adithyan s nair: A Vibe
+[10:10 pm, 24/06/2026] adithyan s nair: https://youtu.be/bpd6TMQz5zo?si=AaaxPXs0CN4JE18e
+[12:43 am, 25/06/2026] adithyan s nair: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adithyan S Nair — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --white: #FFFFFF;
+    --off-white: #F5F5F5;
+    --light-grey: #E8E8E8;
+    --mid-grey: #9A9A9A;
+    --dark-grey: #3A3A3A;
+    --charcoal: #1A1A1A;
+    --accent: #5C5C5C;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--off-white);
+    color: var(--charcoal);
+    overflow-x: hidden;
+    font-weight: 600;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(245,245,245,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--light-grey);
+  }
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+    color: var(--charcoal);
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 36px; list-style: none; }
+  .nav-links a {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--mid-grey);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--charcoal); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 80px;
+  }
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 60px 80px 60px;
+  }
+  .hero-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mid-grey);
+    margin-bottom: 24px;
+  }
+  .hero-name {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1.0;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+  }
+  .hero-name span {
+    display: block;
+    color: var(--mid-grey);
+    font-weight: 600;
+    font-size: clamp(1.8rem, 3vw, 3rem);
+  }
+  .hero-tagline {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--accent);
+    line-height: 1.7;
+    margin-top: 28px;
+    max-width: 420px;
+    border-left: 2px solid var(--light-grey);
+    padding-left: 20px;
+  }
+  .hero-cta {
+    display: flex;
+    gap: 16px;
+    margin-top: 48px;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    display: inline-block;
+    background: var(--charcoal);
+    color: var(--white);
+    padding: 14px 32px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .btn-primary:hover { background: var(--dark-grey); transform: translateY(-2px); }
+  .btn-outline {
+    display: inline-block;
+    border: 1.5px solid var(--dark-grey);
+    color: var(--dark-grey);
+    padding: 14px 32px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+  }
+  .btn-outline:hover { background: var(--charcoal); color: var(--white); transform: translateY(-2px); }
+
+  .hero-right {
+    position: relative;
+    overflow: hidden;
+    background: var(--light-grey);
+  }
+  .hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    filter: grayscale(100%);
+    display: block;
+  }
+  .hero-img-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, var(--off-white) 0%, transparent 15%);
+  }
+
+  /* ABOUT */
+  .about {
+    background: var(--white);
+    padding: 100px 60px;
+  }
+  .section-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--mid-grey);
+    margin-bottom: 48px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .section-label::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 1px;
+    background: var(--light-grey);
+  }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .about-headline {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--charcoal);
+  }
+  .about-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.9;
+    color: var(--accent);
+    margin-top: 24px;
+  }
+  .about-text + .about-text { margin-top: 16px; }
+
+  /* SKILLS */
+  .skills {
+    background: var(--off-white);
+    padding: 100px 60px;
+  }
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 8px;
+  }
+  .skill-card {
+    background: var(--white);
+    padding: 40px 36px;
+    transition: transform 0.2s;
+  }
+  .skill-card:hover { transform: translateY(-4px); }
+  .skill-icon {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    display: block;
+  }
+  .skill-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--charcoal);
+    margin-bottom: 10px;
+  }
+  .skill-desc {
+    font-size: 0.85rem;
+    font-weight: 500;
+    line-height: 1.7;
+    color: var(--mid-grey);
+  }
+
+  /* VENTURE */
+  .venture {
+    background: var(--charcoal);
+    padding: 100px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .venture-tag {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--mid-grey);
+    margin-bottom: 24px;
+  }
+  .venture-name {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+  .venture-name em {
+    font-style: normal;
+    color: var(--mid-grey);
+  }
+  .venture-desc {
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.9;
+    color: #aaa;
+    margin-top: 28px;
+  }
+  .venture-services {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 48px;
+  }
+  .venture-service-item {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 0.85rem;
+    color: #ccc;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  .venture-service-item::before {
+    content: '→';
+    color: var(--mid-grey);
+    font-size: 0.9rem;
+  }
+  .venture-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .venture-stat {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 36px 32px;
+  }
+  .venture-stat-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1;
+  }
+  .venture-stat-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--mid-grey);
+    margin-top: 8px;
+  }
+
+  /* CONTACT */
+  .contact {
+    background: var(--white);
+    padding: 100px 60px;
+    text-align: center;
+  }
+  .contact-headline {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    color: var(--charcoal);
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .contact-sub {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--mid-grey);
+    margin-bottom: 48px;
+  }
+  .contact-email {
+    display: inline-block;
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1rem, 2.5vw, 1.6rem);
+    font-weight: 700;
+    color: var(--charcoal);
+    text-decoration: none;
+    border-bottom: 2px solid var(--charcoal);
+    padding-bottom: 4px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .contact-email:hover { color: var(--mid-grey); border-color: var(--mid-grey); }
+
+  /* FOOTER */
+  footer {
+    background: var(--off-white);
+    border-top: 1px solid var(--light-grey);
+    padding: 32px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .footer-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--dark-grey);
+  }
+  .footer-note {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--mid-grey);
+  }
+
+  /* SCROLL ANIMATIONS */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { gap: 20px; }
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-left { padding: 100px 24px 60px; }
+    .hero-right { height: 60vw; }
+    .about, .skills, .contact { padding: 70px 24px; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .venture { grid-template-columns: 1fr; padding: 70px 24px; gap: 48px; }
+    footer { padding: 24px; flex-direction: column; gap: 8px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">ASN</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#venture">Venture</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">BTech Student · Digital Marketer · Founder</p>
+    <h1 class="hero-name">
+      Adithyan
+      <span>S Nair</span>
+    </h1>
+    <p class="hero-tagline">
+      Not the top of the class — but figuring it out, building things, and helping businesses find their place online.
+    </p>
+    <div class="hero-cta">
+      <a href="#venture" class="btn-primary">See My Work</a>
+      <a href="#contact" class="btn-outline">Get in Touch</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="PHOTO_PLACEHOLDER" alt="Adithyan S Nair" class="hero-img" id="heroPhoto">
+    <div class="hero-img-overlay"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <p class="section-label">About Me</p>
+  <div class="about-grid">
+    <div>
+      <h2 class="about-headline fade-up">Figuring it out,<br>one pixel at a time.</h2>
+    </div>
+    <div class="fade-up">
+      <p class="about-text">
+        I'm a BTech student from a tier-3 college — academics and I have a complicated relationship, but I always find a way through. What really drives me is building things outside the classroom.
+      </p>
+      <p class="about-text">
+        I've been diving deep into digital marketing, web design, and everything AI. I'm genuinely curious about how technology shapes the way people and businesses connect online — and I'm learning by doing.
+      </p>
+      <p class="about-text">
+        When I'm not studying (or pretending to), I'm running <strong>Pixelhexonia</strong> — my own venture helping small businesses and creators grow their presence online.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <p class="section-label">What I Bring</p>
+  <div class="skills-grid">
+    <div class="skill-card fade-up">
+      <span class="skill-icon">🎯</span>
+      <h3 class="skill-title">Digital Marketing</h3>
+      <p class="skill-desc">Learning the craft of reaching the right audience — content strategy, social media, and brand positioning for small businesses.</p>
+    </div>
+    <div class="skill-card fade-up">
+      <span class="skill-icon">🖥️</span>
+      <h3 class="skill-title">Web Design</h3>
+      <p class="skill-desc">Building clean, functional websites that look good and actually serve a purpose. Design is how I think and communicate.</p>
+    </div>
+    <div class="skill-card fade-up">
+      <span class="skill-icon">🤖</span>
+      <h3 class="skill-title">AI Enthusiast</h3>
+      <p class="skill-desc">Deeply interested in how AI is reshaping industries. Exploring tools, staying current, and finding ways to apply them practically.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VENTURE -->
+<section class="venture" id="venture">
+  <div>
+    <p class="venture-tag">Side Hustle → Real Thing</p>
+    <h2 class="venture-name">Pixel<em>hexonia</em></h2>
+    <p class="venture-desc">
+      A digital growth studio for small businesses and creators who want to be taken seriously online. We cut through the noise and build real presence — not just followers.
+    </p>
+    <div class="venture-services">
+      <div class="venture-service-item">Social Media Strategy & Management</div>
+      <div class="venture-service-item">Brand Identity & Web Design</div>
+      <div class="venture-service-item">Content Creation for Creators</div>
+      <div class="venture-service-item">Digital Growth Consulting</div>
+    </div>
+  </div>
+  <div class="venture-visual">
+    <div class="venture-stat">
+      <div class="venture-stat-num">Small</div>
+      <div class="venture-stat-label">Businesses we believe in</div>
+    </div>
+    <div class="venture-stat">
+      <div class="venture-stat-num">Real</div>
+      <div class="venture-stat-label">Results, not vanity metrics</div>
+    </div>
+    <div class="venture-stat">
+      <div class="venture-stat-num">Big</div>
+      <div class="venture-stat-label">Ambitions for every client</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2 class="contact-headline fade-up">Let's build something.</h2>
+  <p class="contact-sub">Got a project, a collab, or just want to talk shop? Drop me a line.</p>
+  <a href="mailto:adithyansnair262@gmail.com" class="contact-email">adithyansnair262@gmail.com</a>
+</section>
+
+<footer>
+  <span class="footer-name">Adithyan S Nair</span>
+  <span class="footer-note">BTech Student · Founder, Pixelhexonia · Kerala, India</span>
+</footer>
+
+<script>
+  // Embed photo as base64
+  const photoEl = document.getElementById('heroPhoto');
+  photoEl.src = 'YOUR_BASE64_IMAGE_HERE';
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(el => {
+      if (el.isIntersecting) {
+        el.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
